@@ -49,7 +49,7 @@ Tablas completas: `corrida_final/resultados_test.csv` y `corrida_final/comparaci
 
 ```
 susy-dru/
-├── informe/                  informe final en PDF (60 páginas)
+├── informe/                  informe final en PDF (61 páginas)
 ├── corrida_final/            corrida pre-registrada del 7/11/2026 (caps. 3 y 4 del informe): script, configuración
 │                             congelada, 115 corridas cuánticas en scores/, resultados, comparaciones y los scripts
 │                             que generan las figuras y tablas del informe. Ver su README.
